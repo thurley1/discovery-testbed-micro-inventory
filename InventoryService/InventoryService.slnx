@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/InventoryService.Domain/InventoryService.Domain.csproj" />
+  <Project Path="src/InventoryService.WebApi/InventoryService.WebApi.csproj" />
+</Solution>
